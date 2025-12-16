@@ -1362,30 +1362,41 @@ export default function RestaurantMenu() {
 
       {/* HEADER */}
       <header className="max-w-6xl mx-auto mb-8">
-        <div className="flex flex-col items-center text-center sm:flex-row sm:items-center sm:text-left sm:gap-3">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-center sm:text-left">
 
-          {/* LOGO */}
-          <img
-            src="/Images/logo.png"
-            alt="Cafe Logo"
-            className="h-10 sm:h-12 object-contain mb-2 sm:mb-0"
-          />
+          {/* LEFT: LOGO + TITLE */}
+          <div className="flex flex-col items-center sm:flex-row sm:items-center sm:gap-3">
+            {/* LOGO */}
+            <img
+              src="/Images/logo.png"
+              alt="Cafe Logo"
+              className="h-10 sm:h-12 object-contain mb-2 sm:mb-0"
+            />
 
-          {/* TEXT */}
-          <div>
-            <h1
-              className="text-2xl sm:text-4xl font-extrabold tracking-tight"
-              style={GOLD_GRADIENT}
-            >
-              SNAKKERS-WE ARE TASTIER
-            </h1>
+            {/* TEXT */}
+            <div>
+              <h1
+                className="text-2xl sm:text-4xl font-extrabold tracking-tight"
+                style={GOLD_GRADIENT}
+              >
+                SNAKKERS-WE ARE TASTIER
+              </h1>
 
-            <p
-              className="text-sm sm:text-base"
-              style={{ ...GOLD_SOFT, opacity: 0.75 }}
-            >
-              Modern restaurant menu — filter & search
-            </p>
+              <p
+                className="text-sm sm:text-base"
+                style={{ ...GOLD_SOFT, opacity: 0.75 }}
+              >
+                Modern restaurant menu — filter & search
+              </p>
+            </div>
+          </div>
+
+          {/* RIGHT: CONTACT INFO */}
+          <div className="flex flex-col items-center sm:items-end text-sm sm:text-base" style={GOLD_SOFT}>
+            <p className="font-semibold">Snakkers Patti Branch</p>
+            <p className="text-xs opacity-90">Opposite Catholic Church, Khemkarn Road, Thakarpura, Patti</p>
+            <p className="font-bold mt-1 text-lg">Free Home Delivery</p>
+            <p className="font-mono text-lg">No: 8150801313</p>
           </div>
 
         </div>
